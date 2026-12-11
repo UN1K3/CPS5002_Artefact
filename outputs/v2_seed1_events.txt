@@ -1,0 +1,7 @@
+[020] T-1000 burns in a hazard cell (-12)
+[021] T-1000 burns in a hazard cell (-12)
+[025] Hazard spreads to (29, 6)
+[033] T-1000 detects John
+[046] T-800 attacks T-1000: MISS
+[046] T-800 first threat response: ATTACK
+[046] SIMULATION ENDS: ESCAPED

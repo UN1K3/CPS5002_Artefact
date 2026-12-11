@@ -1,0 +1,13 @@
+[025] Hazard spreads to (29, 6)
+[050] Hazard spreads to (29, 5)
+[075] Hazard spreads to (14, 6)
+[100] Hazard spreads to (28, 9)
+[125] Hazard spreads to (14, 5)
+[150] Hazard spreads to (16, 6)
+[175] Hazard spreads to (14, 7)
+[200] Hazard spreads to (15, 5)
+[225] Hazard spreads to (17, 6)
+[250] Hazard spreads to (2, 15)
+[275] Hazard spreads to (0, 15)
+[300] Hazard spreads to (13, 6)
+[300] SIMULATION ENDS: TIMEOUT

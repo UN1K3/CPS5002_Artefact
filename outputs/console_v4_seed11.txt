@@ -1,0 +1,47 @@
+[025] Hazard spreads to (29, 24)
+[031] T-1000 detects John
+[033] T-800 first threat response: INTERCEPT
+[050] Hazard spreads to (1, 11)
+[051] Encounter #1: T-1000 within 2 of John
+[052] T-800 attacks T-1000: HIT -18
+[052] T-1000 is stunned by the T-800
+[053] T-800 attacks T-1000: HIT -18
+[054] T-800 attacks T-1000: HIT -18
+[055] T-800 attacks T-1000: HIT -18
+[056] T-800 attacks T-1000: MISS
+[057] T-800 attacks T-1000: HIT -18
+[057] T-1000 attacks John: HIT -25
+[058] T-800 attacks T-1000: HIT -18
+[058] John evades the T-1000
+[058] SIMULATION ENDS: T1000_DESTROYED
+
+SUMMARY
+  version                  v4
+  seed                     11
+  wall_density             0.18
+  outcome                  T1000_DESTROYED
+  john_survived            1
+  escaped                  0
+  t1000_destroyed          1
+  steps                    58
+  john_hp                  75
+  t800_hp                  150
+  t800_energy              21.2
+  t1000_hp                 0
+  john_distance            57
+  t800_distance            45
+  t1000_distance           55
+  encounters               1
+  evasions                 1
+  t1000_detect_step        31
+  t800_first_response      33
+  t800_response_latency    0
+  damage_to_john           25.0
+  damage_to_t1000          108.0
+  hazard_damage            0.0
+  t1000_blocked_steps      0
+  t1000_revisit_ratio      0.018
+  john_revisit_ratio       0.19
+  t1000_strategy_switches  0
+
+Logs written to outputs/ (prefix v4_seed11)

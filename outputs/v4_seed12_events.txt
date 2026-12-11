@@ -1,0 +1,15 @@
+[023] T-800 first threat response: INTERCEPT
+[024] T-1000 detects John
+[025] Hazard spreads to (12, 10)
+[028] T-800 attacks T-1000: HIT -18
+[029] T-800 attacks T-1000: HIT -18
+[029] Encounter #1: T-1000 within 2 of John
+[030] T-800 attacks T-1000: MISS
+[031] T-800 attacks T-1000: HIT -18
+[032] T-1000 attacks John: HIT -25
+[032] T-800 attacks T-1000: HIT -18
+[032] T-1000 is stunned by the T-800
+[033] T-800 attacks T-1000: HIT -18
+[034] T-800 attacks T-1000: HIT -18
+[034] John evades the T-1000
+[034] SIMULATION ENDS: T1000_DESTROYED

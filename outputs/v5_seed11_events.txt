@@ -1,0 +1,30 @@
+[025] Hazard spreads to (29, 24)
+[040] T-1000 abandons ambush strategy and switches to search
+[043] T-1000 detects John
+[043] T-800 first threat response: INTERCEPT
+[048] T-1000 detects lack of progress and re-routes (flank)
+[048] Encounter #1: T-1000 within 2 of John
+[050] Hazard spreads to (1, 11)
+[054] T-1000 detects lack of progress and re-routes (flank)
+[062] T-1000 detects lack of progress and re-routes (flank)
+[069] T-1000 detects lack of progress and re-routes (flank)
+[075] Hazard spreads to (27, 26)
+[075] T-1000 detects lack of progress and re-routes (flank)
+[082] T-1000 detects lack of progress and re-routes (flank)
+[088] T-1000 detects lack of progress and re-routes (flank)
+[097] T-1000 detects lack of progress and re-routes (flank)
+[100] Hazard spreads to (28, 23)
+[102] T-800 attacks T-1000: MISS
+[102] Encounter #2: T-1000 within 2 of John
+[103] T-800 attacks T-1000: MISS
+[104] T-800 attacks T-1000: MISS
+[105] T-1000 attacks John: MISS
+[105] T-800 attacks T-1000: HIT -18
+[106] T-1000 attacks John: HIT -25
+[107] T-1000 attacks John: HIT -25
+[108] T-1000 attacks John: MISS
+[109] T-1000 detects lack of progress and re-routes (flank)
+[111] T-1000 attacks John: HIT -25
+[115] T-1000 attacks John: MISS
+[116] T-1000 attacks John: HIT -25
+[116] SIMULATION ENDS: JOHN_KILLED

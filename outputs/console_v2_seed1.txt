@@ -1,0 +1,38 @@
+[020] T-1000 burns in a hazard cell (-12)
+[021] T-1000 burns in a hazard cell (-12)
+[025] Hazard spreads to (29, 6)
+[033] T-1000 detects John
+[046] T-800 attacks T-1000: MISS
+[046] T-800 first threat response: ATTACK
+[046] SIMULATION ENDS: ESCAPED
+
+SUMMARY
+  version                  v2
+  seed                     1
+  wall_density             0.18
+  outcome                  ESCAPED
+  john_survived            1
+  escaped                  1
+  t1000_destroyed          0
+  steps                    46
+  john_hp                  100
+  t800_hp                  150
+  t800_energy              44.0
+  t1000_hp                 86.4
+  john_distance            46
+  t800_distance            39
+  t1000_distance           46
+  encounters               0
+  evasions                 0
+  t1000_detect_step        33
+  t800_first_response      46
+  t800_response_latency    18
+  damage_to_john           0.0
+  damage_to_t1000          24.0
+  hazard_damage            24.0
+  t1000_blocked_steps      0
+  t1000_revisit_ratio      0.149
+  john_revisit_ratio       0.0
+  t1000_strategy_switches  0
+
+Logs written to outputs/ (prefix v2_seed1)

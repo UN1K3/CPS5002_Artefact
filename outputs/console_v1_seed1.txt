@@ -1,0 +1,44 @@
+[025] Hazard spreads to (29, 6)
+[050] Hazard spreads to (29, 5)
+[075] Hazard spreads to (14, 6)
+[100] Hazard spreads to (28, 9)
+[125] Hazard spreads to (14, 5)
+[150] Hazard spreads to (16, 6)
+[175] Hazard spreads to (14, 7)
+[200] Hazard spreads to (15, 5)
+[225] Hazard spreads to (17, 6)
+[250] Hazard spreads to (2, 15)
+[275] Hazard spreads to (0, 15)
+[300] Hazard spreads to (13, 6)
+[300] SIMULATION ENDS: TIMEOUT
+
+SUMMARY
+  version                  v1
+  seed                     1
+  wall_density             0.18
+  outcome                  TIMEOUT
+  john_survived            1
+  escaped                  0
+  t1000_destroyed          0
+  steps                    300
+  john_hp                  100
+  t800_hp                  150
+  t800_energy              39.6
+  t1000_hp                 100
+  john_distance            233
+  t800_distance            9
+  t1000_distance           300
+  encounters               0
+  evasions                 0
+  t1000_detect_step        None
+  t800_first_response      None
+  t800_response_latency    None
+  damage_to_john           0.0
+  damage_to_t1000          0.0
+  hazard_damage            0.0
+  t1000_blocked_steps      0
+  t1000_revisit_ratio      0.99
+  john_revisit_ratio       0.949
+  t1000_strategy_switches  0
+
+Logs written to outputs/ (prefix v1_seed1)
